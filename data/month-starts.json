@@ -12,6 +12,94 @@
         "https://pakobserver.net/?p=786836",
         "https://bloompakistan.com/?p=187344"
       ]
+    },
+    {
+      "hijri_year": 1448,
+      "hijri_month": 7,
+      "first_day": "2026-12-11",
+      "sighted_on_29th": true,
+      "sources": [
+        "https://bolnews.com/",
+        "https://dialoguepakistan.com/",
+        "https://dunyanews.tv/",
+        "https://en.dailypakistan.com.pk/",
+        "https://english.aaj.tv/",
+        "https://minutemirror.com.pk/",
+        "https://mmnews.tv/",
+        "https://nation.com.pk/",
+        "https://pakistantoday.com.pk/",
+        "https://pakobserver.net/",
+        "https://samaa.tv/",
+        "https://tapmad.com/",
+        "https://tribune.com.pk/"
+      ],
+      "evidence": [
+        {
+          "publisher": "minutemirror.com.pk",
+          "title": "Rajab Moon sighted in Pakistan, First day to fall on December 11 - Minute Mirror",
+          "published": "2026-12-10T21:45:28+05:00"
+        },
+        {
+          "publisher": "pakistantoday.com.pk",
+          "title": "Rajab moon sighted in Pakistan, first day on December 11 - Pakistan Today",
+          "published": "2026-12-10T21:28:26+05:00"
+        },
+        {
+          "publisher": "nation.com.pk",
+          "title": "Rajab moon sighted, first Rajab on Friday - The Nation (Pakistan )",
+          "published": "2026-12-10T20:07:30+05:00"
+        },
+        {
+          "publisher": "bolnews.com",
+          "title": "Rajab moon sighted in Pakistan, Shab-e-Meraj set for January 5 - Bol News",
+          "published": "2026-12-10T20:07:59+05:00"
+        },
+        {
+          "publisher": "english.aaj.tv",
+          "title": "Rajab moon sighted in Pakistan, first day to fall on Friday - Aaj English TV",
+          "published": "2026-12-10T19:44:01+05:00"
+        },
+        {
+          "publisher": "dialoguepakistan.com",
+          "title": "Rajab 1448 AH moon sighted in Pakistan - Dialogue Pakistan",
+          "published": "2026-12-10T21:23:17+05:00"
+        },
+        {
+          "publisher": "pakobserver.net",
+          "title": "Shab-e-Meraj on January 5 as Rajab moon sighted in Pakistan - Pakistan Observer",
+          "published": "2026-12-10T20:13:58+05:00"
+        },
+        {
+          "publisher": "dunyanews.tv",
+          "title": "Rajab moon sighted in Pakistan, Shab-e-Meraj to fall on Jan 5 - Dunya News",
+          "published": "2026-12-10T19:12:06+05:00"
+        },
+        {
+          "publisher": "mmnews.tv",
+          "title": "Rajab Moon Sighted in Pakistan; Shab-e-Meraj to Be Observed on January 5, 2027 - MM News",
+          "published": "2026-12-10T18:56:28+05:00"
+        },
+        {
+          "publisher": "en.dailypakistan.com.pk",
+          "title": "Rajab moon sighted; Shab-e-Meraj to be observed on January 5 - Daily Pakistan",
+          "published": "2026-12-10T18:42:09+05:00"
+        },
+        {
+          "publisher": "tapmad.com",
+          "title": "Rajab Moon Sighted in Pakistan, Shab-e-Miraj to Be Observed on January 5 - Tapmad",
+          "published": "2026-12-10T20:36:38+05:00"
+        },
+        {
+          "publisher": "samaa.tv",
+          "title": "Rajab moon sighted, first day to fall on Dec 11 - samaa tv",
+          "published": "2026-12-10T19:44:17+05:00"
+        },
+        {
+          "publisher": "tribune.com.pk",
+          "title": "Rajab moon sighted, first day to fall on Friday - The Express Tribune",
+          "published": "2026-12-10T21:13:29+05:00"
+        }
+      ]
     }
   ]
 }
